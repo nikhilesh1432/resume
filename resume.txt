@@ -1,0 +1,75 @@
+KOLLA NIKHILESH BABU
+E-mail : nikhilesh.kolla@gmail.com Linkedin: https://www.linkedin.com/in/nikhilesh-babu-2b45a7249/
+Contact:  8074509321 | GitHub: https://github.com/nikhilesh1432
+Nagulapalem, Purchoor, Bapatla, Andhra Pradesh, Pin: 523169
+
+PROFESSIONAL SUMMARY
+
+Python Developer with experience in Python, SQL, REST APIs, AI/ML, Linux, Git, AWS EC2, Azure Virtual Machines, VPS management and cloud-based application deployment. Demonstrated expertise in backend development, automation, database management, API integration, cloud infrastructure support, and security monitoring. Proven ability to develop scalable solutions, automate business processes, and deliver reliable applications in collaborative Agile environments. Passionate about Data Engineering, Cloud Technologies, Artificial Intelligence, and Cybersecurity.
+
+TECHNICAL SKILLS
+
+Languages:	Python, JavaScript, HTML, CSS, Cybersecurity
+Databases:	SQL, MongoDB, DBMS Concepts 
+APIs & Tools: REST APIs, Git, GitHub, VS Code, Linux, Automation, VPN, VPS
+Concepts:	OOP, Cloud, Backend Development, Automation Scripting, AI/ML Fundamentals
+
+EXPERIENCE
+
+Company: Dilnam Technologies                                                            Jan 2026 – Present
+Role: Python Developer
+Developed and maintained Python applications to automate Data processes and improve operational efficiency.
+Developed and maintained RESTful APIs using Python to facilitate JSON-based data exchange between frontend applications and backend systems.
+Utilized Git and GitHub for source code management, version control and collaborative software development.
+Developed Python utilities to automate Linux security log monitoring and identify suspicious login activities.
+Collaborated with team members through GitHub repositories, pull requests and code reviews. 
+Worked with AI and machine learning concepts to automate data processing and decision-making tasks.
+Utilized SQL and Python to extract, transform, validate and analyze data, enabling efficient reporting and business operations.
+Developed Python applications that utilized SQL databases for data storage, retrieval and AI-driven data processing workflows.
+Configured and managed VPS environments on Linux for application deployment, testing and monitoring.
+Configured and maintained cloud-based virtual servers on AWS and Azure for development, testing, monitoring and production environments.
+Monitored Linux server logs and security events on AWS EC2 and Azure VMs to identify potential threats and system anomalies.
+Utilized Remote Desktop Protocol (RDP) to securely access and manage Windows-based virtual machines and servers.
+
+INTERNSHIP EXPERIENCE
+
+Company: Dilnam Technology                                                   July 2025 – December 2025
+Role: Python Developer
+Designed and developed Python-based backend scripts and automation tools, improving internal workflow efficiency.
+Used Git and GitHub to commit, push, pull and manage source code changes in a collaborative development environment.
+Developed and optimized SQL queries for data extraction, filtering, reporting and validation activities.
+Implemented database CRUD operations for storing, retrieving, and managing application data using efficient query structures.
+Assisted in managing Linux-based AWS EC2 utilizing SSH and VPN technologies for secure remote access, system monitoring and application support.
+Utilized Git version control for collaborative development, code tracking and peer code reviews.
+
+
+PROJECTS
+
+AI-Based Resume Screening System
+Python • Flask • MongoDB • NLP • REST APIs
+Built a Python application to analyze and rank resumes against job descriptions using NLP techniques (skill extraction, keyword matching).
+Developed backend APIs with Flask to process resume data and return ranked candidate results.
+Integrated MongoDB for storing resumes and processed analytics data.
+Demonstrated practical AI/ML application — directly relevant to modern hiring and automation workflows.
+
+Telegram Automation Bots
+Python • Pyrogram • REST APIs • Automation
+Developed multiple production-grade Telegram bots using Python and Pyrogram for real-world task automation.
+Created a music streaming bot that fetches and streams audio from YouTube via API integration.
+Implemented automation features for managing Telegram group activities at scale.
+
+Temple Ticket Booking Web Application
+HTML • CSS • JavaScript • ReactJS • NodeJS
+Developed a full-stack web platform for booking temple services including Darshan tickets, taxis and accommodation.
+Built responsive UI using ReactJS and implemented backend booking management with NodeJS.
+
+EDUCATION
+
+B.Tech – Computer Science Engineering — Kallam Harinadhreddy Institute of Technology
+2020 – 2024      CGPA: 7.7
+Intermediate (MPC) — Sri Chaitanya Junior College, Vijayawada	CGPA: 8.89
+SSC — M.S.F.S High School, Guntur	CGPA: 9.3
+
+STRENGTHS
+
+Problem Solving • Clean Code Practices • Debugging • API Development • Team Collaboration • Continuous Learning
